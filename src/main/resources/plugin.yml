@@ -1,0 +1,6 @@
+name: Super-EndBox
+version: '1.0'
+main: com.fluxcraft.end6.End6
+api-version: '1.21'
+description: Extends Ender Chests and Barrels to 6 rows
+author: FluxCraft
